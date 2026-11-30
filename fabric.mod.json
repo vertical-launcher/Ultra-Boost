@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ultraboost",
+  "version": "0.1.0",
+  "name": "UltraBoost 130 FPS",
+  "description": "Lightweight optimization mod for low-end devices.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.ultraboost.UltraBoostClient"
+    ]
+  },
+  "mixins": [
+    "ultraboost.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
